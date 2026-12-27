@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="./assets/hero.svg" alt="Andika Pramuditya — JavaScript, Open Source, and the Web" width="100%" />
+    <img src="./assets/hero.svg" alt="Andika Pramuditya" width="100%" />
 </div>
 
 <p align="center">
